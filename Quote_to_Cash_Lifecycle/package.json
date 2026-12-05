@@ -1,0 +1,13 @@
+{
+  "name": "quote-to-cash-lifecycle",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Salesforce quote-to-cash build: tiered pricing, bundles, approvals, order and contract automation, Stripe invoicing and payment webhooks.",
+  "scripts": {
+    "check:apex": "node scripts/ci/check-apex-syntax.js force-app/main/default/classes && node scripts/ci/check-apex-syntax.js force-app/main/default/triggers"
+  },
+  "devDependencies": {
+    "@apexdevtools/apex-parser": "^5.3.0"
+  },
+  "license": "MIT"
+}
